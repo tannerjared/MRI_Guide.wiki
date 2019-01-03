@@ -18,14 +18,14 @@ But again, tissue segmentation tends to reduce in accuracy with children brains 
 
 You will need to set the environmental variables when you want to use the program, if you haven't already:
 
-$ export ANTSPATH=/usr/local/antsbin/bin/
-$ PATH=${ANTSPATH}:${PATH}
+<code>$ export ANTSPATH=/usr/local/antsbin/bin/</code>
+<code>$ PATH=${ANTSPATH}:${PATH}</code>
 
 Using ANTs Cortical Thickness for the first time
 
 To run the program, you should be able to type in a new Terminal window to see the available options:
 
-$ antsCorticalThickness.sh 
+<code>$ ./antsCorticalThickness.sh </code>
 
 antsCorticalThickness.sh performs T1 anatomical brain processing where the following steps are currently applied:
 
@@ -36,17 +36,17 @@ antsCorticalThickness.sh performs T1 anatomical brain processing where the follo
 
 **Usage:**
 
-antsCorticalThickness.sh -d imageDimension
+<code>antsCorticalThickness.sh -d imageDimension
               -a anatomicalImage
               -e brainTemplate
               -m brainExtractionProbabilityMask
               -p brainSegmentationPriors
               <OPTARGS>
-              -o outputPrefix
+              -o outputPrefix</code>
 
 **Example:**
 
-bash /usr/local/antsbin/bin/antsCorticalThickness.sh -d 3 -a t1.nii.gz -e brainWithSkullTemplate.nii.gz -m brainPrior.nii.gz -p segmentationPriors%d.nii.gz -o output
+<code>bash /usr/local/antsbin/bin/antsCorticalThickness.sh -d 3 -a t1.nii.gz -e brainWithSkullTemplate.nii.gz -m brainPrior.nii.gz -p segmentationPriors%d.nii.gz -o output</code>
 
 **Required arguments:**
 
@@ -139,16 +139,9 @@ ANTs Cortical Thickness
 
 This process takes hours to run on a typical computer, so make sure you are able to press go and then not touch the computer until it has finished running. You will want to run in test / debug mode first by adding to your command-line -z 1.
 
-$ cd ~/preprocessing-t1-example/1222_032309/
-$ antsCorticalThickness.sh -d 3 \
-  -a n4_resliced.nii.gz \
-  -e OASIS-30_Atropos_template/T_template0.nii.gz \
-  -t OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz \
-  -m OASIS-30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz \
-  -f OASIS-30_Atropos_template/T_template0_BrainCerebellumExtractionMask.nii.gz \
-  -p OASIS-30_Atropos_template/Priors2/priors%d.nii.gz \
-  -q 1 \
-  -o antsCorticalThickness/
+<code>$ cd ~/preprocessing-t1-example/1222_032309/</code>
+
+<code>$ antsCorticalThickness.sh -d 3 -a n4_resliced.nii.gz -e OASIS-30_Atropos_template/T_template0.nii.gz -t OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz -m OASIS30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz -f OASIS-30_Atropos_template/T_template0_BrainCerebellumExtractionMask.nii.gz -p OASIS-30_Atropos_template/Priors2/priors%d.nii.gz -q 1 -o antsCorticalThickness/</code>
 
 What you end up with
 
@@ -156,87 +149,57 @@ There's a long list of files after the script runs:
 
 <code>$ ls</code>
  
-BrainExtractionBrain.nii.gz
+     BrainExtractionBrain.nii.gz
+     BrainExtractionMask.nii.gz
+     BrainNormalizedToTemplate.nii.gz
+     BrainSegmentation0N4.nii.gz
+     BrainSegmentationConvergence.txt
+     BrainSegmentation.nii.gz
+     BrainSegmentationPosteriors1.nii.gz
+     BrainSegmentationPosteriors2.nii.gz
+     BrainSegmentationPosteriors3.nii.gz
+     BrainSegmentationPosteriors4.nii.gz
+     BrainSegmentationPosteriors5.nii.gz
+     BrainSegmentationPosteriors6.nii.gz
+     BrainSegmentationPriorInverseWarped.nii.gz
+     BrainSegmentationTiledMosaic.png
+     brainvols.csv
+     CorticalThickness.nii.gz
+     CorticalThicknessNormalizedToTemplate.nii.gz
+     CorticalThicknessTiledMosaic.png
+     ExtractedBrain0N4.nii.gz
+     ExtractedTemplateBrain.nii.gz
+     RegistrationTemplateBrainMask.nii.gz
+     SubjectToTemplate0GenericAffine.mat
+     SubjectToTemplate1Warp.nii.gz
+     SubjectToTemplateInverseWarped.nii.gz
+     SubjectToTemplateLogJacobian.nii.gz
+     TemplateToSubject0Warp.nii.gz
+     TemplateToSubject1GenericAffine.mat
 
-BrainExtractionMask.nii.gz
+To make things easier, we can copy the important files into our main participant directory:
 
-BrainNormalizedToTemplate.nii.gz
+<code>$ cd ~/preprocessing-t1-example/</code>
 
-BrainSegmentation0N4.nii.gz
+<code>$ cp antsCorticalThickness/BrainExtractionBrain.nii.gz brain.nii.gz</code>
 
-BrainSegmentationConvergence.txt
+<code>$ cp antsCorticalThickness/BrainExtractionMask.nii.gz mask.nii.gz</code>
 
-BrainSegmentation.nii.gz
-
-BrainSegmentationPosteriors1.nii.gz
-
-BrainSegmentationPosteriors2.nii.gz
-
-BrainSegmentationPosteriors3.nii.gz
-
-BrainSegmentationPosteriors4.nii.gz
-
-BrainSegmentationPosteriors5.nii.gz
-
-BrainSegmentationPosteriors6.nii.gz
-
-BrainSegmentationPriorInverseWarped.nii.gz
-
-BrainSegmentationTiledMosaic.png
-
-brainvols.csv
-
-CorticalThickness.nii.gz
-
-CorticalThicknessNormalizedToTemplate.nii.gz
-
-CorticalThicknessTiledMosaic.png
-
-ExtractedBrain0N4.nii.gz
-
-ExtractedTemplateBrain.nii.gz
-
-RegistrationTemplateBrainMask.nii.gz
-
-SubjectToTemplate0GenericAffine.mat
-
-SubjectToTemplate1Warp.nii.gz
-
-SubjectToTemplateInverseWarped.nii.gz
-
-SubjectToTemplateLogJacobian.nii.gz
-
-TemplateToSubject0Warp.nii.gz
-
-TemplateToSubject1GenericAffine.mat
-
-
-To make things easier, I will copy the important files into my main participant directory:
-
-$ cd ~/preprocessing-t1-example/
-
-$ cp antsCorticalThickness/BrainExtractionBrain.nii.gz brain.nii.gz
-
-$ cp antsCorticalThickness/BrainExtractionMask.nii.gz mask.nii.gz
-
-$ cp antsCorticalThickness/BrainSegmentation.nii.gz tissue_segmentation.nii.gz
+<code>$ cp antsCorticalThickness/BrainSegmentation.nii.gz tissue_segmentation.nii.gz</code>
 
 
 To do this in batch form:
 
-$ for i in $(find ~/preprocessing-t1-example/ -type d -name "antsCorticalThickness"); do
-> subjDir=$(dirname $i)
-> cp $i/BrainExtractionBrain.nii.gz ${subjDir}/brain.nii.gz
-> cp $i/BrainExtractionMask.nii.gz ${subjDir}/mask.nii.gz
-> cp $i/BrainSegmentation.nii.gz ${subjDir}/tissue_segmentation.nii.gz
-> done
+<code>$ for i in $(find ~/preprocessing-t1-example/ -type d -name "antsCorticalThickness"); do subjDir=$(dirname $i) ; cp $i/BrainExtractionBrain.nii.gz ${subjDir}/brain.nii.gz ; cp $i/BrainExtractionMask.nii.gz ${subjDir}/mask.nii.gz ; cp $i/BrainSegmentation.nii.gz ${subjDir}/tissue_segmentation.nii.gz ; done</code>
 
-Note
+**Note**
 
-    The templates require the full path to their directory and the <prefix> requires the full path to its desired directory. For example, the templates may need to have shared/templates/OASIS-30_Atropos_template/desired_template. If your running command line from where you want the created files to be made then you only need to type in the title you want to prefix each file it outputs.
+The templates require the full path to their directory and the <prefix> requires the full path to its desired directory. For example, the templates may need to have shared/templates/OASIS-30_Atropos_template/desired_template. If you're running command line from where you want the created files to be made then you only need to type in the title you want to prefix each file it outputs.
 
-    Atropos templates can be obtained here
+[Atropos templates can be obtained here](https://mindboggle.info/data)
 
-    This is a good source for other templates with priors
+[This is a good source for other templates](https://www.nitrc.org/search/?type_of_search=group&q=template)
 
-    Using this script is super helpful if you ever want to run shape analyses on cortical labels acquired from FreeSurfer. If you have a FreeSurfer dataset and this output from this script, you can run MindBoggle.
+[Other templates with priors are available here](https://drive.google.com/drive/folders/0B4SvObeEfaRySUNDOE5DWksyQ0k)
+
+Using this script is super helpful if you ever want to run shape analyses on cortical labels acquired from FreeSurfer. If you have a FreeSurfer dataset and this output from this script, you can run [MindBoggle](https://mindboggle.readthedocs.io/en/latest/).
