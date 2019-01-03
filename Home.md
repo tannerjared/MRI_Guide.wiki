@@ -48,4 +48,4 @@ Another option is with Windows 10 and the [Windows Subsystem for Linux](https://
 * [ITK](install_itk)
 * [Convert3D](install_convert3d)
 
-Windows Subsystem for Linux Documentation
+[Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
