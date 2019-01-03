@@ -1,27 +1,22 @@
-Table of Contents:
-
-    Before you begin
-    Using ANTs Cortical Thickness for the first time
-    ANTs Cortical Thickness
-        What you end up with
-            Note
-
 Brain extraction is a necessary step in all neuroimaging processing pipelines and it absolutely critical before doing any three-tissue segmentation. Although there are many tools and options for acquiring brain extraction:
 
-    FSL BET
-    IDeA Lab BET
+[FSL BET](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET)
 
-Many of these tools fail when dealing with typical and atypical children brains and adult atypical MR images. An alternative brain extraction method is to use image registration. The current pipeline uses a script provided by the ANTs program. In it's most simplistic form, by registering a template image to each participant, we are able to acquire a rough brain mask. With a general brain mask, ANTs is able to refine it by doing three-tissue segmentation.
+[IDeA Lab BET](http://idealab.ucdavis.edu/software/skullstrip_t1.php)
+
+Many of these tools can fail when dealing with typical and atypical children brains and adult atypical MR images. An alternative brain extraction method is to use image registration. The current pipeline uses a script provided by the ANTs program. In it's most simplistic form, by registering a template image to each participant, we are able to acquire a rough brain mask. With a general brain mask, ANTs is able to refine it by doing three-tissue segmentation.
 
 Three-tissue segmentation is when you parcellate the brain in gray matter, white matter, and CSF. Again, there are several other options for acquiring tissue segmentation automatically:
 
-    FSL FAST
-    SPM Image Segmentation
+[FSL FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST)
+
+[SPM Image Segmentation](https://www.fil.ion.ucl.ac.uk/spm/doc/books/hbf2/pdfs/Ch5.pdf)
 
 But again, tissue segmentation tends to reduce in accuracy with children brains and atypical adult brains. The ANTs program uses multiple approaches when acquiring tissue segmentation: cortical constraints and prior probabilities. By combing common sense cortical constraints and probability masks, they are able to again acquire much more robust tissue segmentation in populations with very variable MR images.
-Before you begin
 
-You will need to set the environmental variables when you want to use the program:
+****Before you begin****
+
+You will need to set the environmental variables when you want to use the program, if you haven't already:
 
 $ export ANTSPATH=/usr/local/antsbin/bin/
 $ PATH=${ANTSPATH}:${PATH}
@@ -39,7 +34,7 @@ antsCorticalThickness.sh performs T1 anatomical brain processing where the follo
   3. Cortical thickness
   4. (Optional) registration to a template
 
-Usage:
+**Usage:**
 
 antsCorticalThickness.sh -d imageDimension
               -a anatomicalImage
@@ -49,11 +44,11 @@ antsCorticalThickness.sh -d imageDimension
               <OPTARGS>
               -o outputPrefix
 
-Example:
+**Example:**
 
-  bash /usr/local/antsbin/bin/antsCorticalThickness.sh -d 3 -a t1.nii.gz -e brainWithSkullTemplate.nii.gz -m brainPrior.nii.gz -p segmentationPriors%d.nii.gz -o output
+bash /usr/local/antsbin/bin/antsCorticalThickness.sh -d 3 -a t1.nii.gz -e brainWithSkullTemplate.nii.gz -m brainPrior.nii.gz -p segmentationPriors%d.nii.gz -o output
 
-Required arguments:
+**Required arguments:**
 
 We use *intensity* to denote the original anatomical image of the brain.
 
@@ -81,18 +76,19 @@ We use *label* to denote a label image with values in range 0 to N.
                                                   2:  cortical gm
                                                   3:  wm
                                                   4:  deep gm
-     -o:  Output prefix                         The following images are created:
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainExtractionMask.nii.gz
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentation.nii.gz
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentation*N4.nii.gz One for each anatomical input
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentationPosteriors*1.nii.gz  CSF
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentationPosteriors*2.nii.gz  GM
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentationPosteriors*3.nii.gz  WM
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentationPosteriors*4.nii.gz  DEEP GM
-                                                  * ...
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpBrainSegmentationPosteriors*N.nii.gz where there are N priors
-                                                  *                              Number formatting of posteriors matches that of the priors.
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpCorticalThickness.nii.gz
+     -o:  Output prefix
+                                                  The following images are created:
+                                                  */tmp7187/tmpBrainExtractionMask.nii.gz
+                                                  */tmp7187/tmpBrainSegmentation.nii.gz
+                                                  */tmp7187/tmpBrainSegmentation*N4.nii.gz One for each anatomical input
+                                                  */tmp7187/tmpBrainSegmentationPosteriors*1.nii.gz  CSF
+                                                  */tmp7187/tmpBrainSegmentationPosteriors*2.nii.gz  GM
+                                                  */tmp7187/tmpBrainSegmentationPosteriors*3.nii.gz  WM
+                                                  */tmp7187/tmpBrainSegmentationPosteriors*4.nii.gz  DEEP GM
+                                                  *...
+                                                  */tmp7187/tmpBrainSegmentationPosteriors*N.nii.gz where there are N priors
+                                                  Number formatting of posteriors matches that of the priors.
+                                                  */tmp7187//tmpCorticalThickness.nii.gz
 
 Optional arguments:
 
@@ -103,10 +99,10 @@ Optional arguments:
                                                 We perform the registration (fixed image = individual subject
                                                 and moving image = template) to produce the files.
                                                 The output from this step is
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpTemplateToSubject0GenericAffine.mat
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpTemplateToSubject1Warp.nii.gz
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpTemplateToSubject1InverseWarp.nii.gz
-                                                  * /Users/mriresearch/Documents/byu-mri-guide/wiki//tmp7187//tmpTemplateToSubjectLogJacobian.nii.gz
+                                                  */tmp7187/tmpTemplateToSubject0GenericAffine.mat
+                                                  */tmp7187/tmpTemplateToSubject1Warp.nii.gz
+                                                  */tmp7187/tmpTemplateToSubject1InverseWarp.nii.gz
+                                                  */tmp7187/tmpTemplateToSubjectLogJacobian.nii.gz
      -f:  extraction registration mask          Mask (defined in the template space) used during registration
                                                 for brain extraction.
      -k:  keep temporary files                  Keep brain extraction/segmentation warps, etc (default = 0).
@@ -158,41 +154,73 @@ What you end up with
 
 There's a long list of files after the script runs:
 
-$ ls 
+<code>$ ls</code>
+ 
 BrainExtractionBrain.nii.gz
+
 BrainExtractionMask.nii.gz
+
 BrainNormalizedToTemplate.nii.gz
+
 BrainSegmentation0N4.nii.gz
+
 BrainSegmentationConvergence.txt
+
 BrainSegmentation.nii.gz
+
 BrainSegmentationPosteriors1.nii.gz
+
 BrainSegmentationPosteriors2.nii.gz
+
 BrainSegmentationPosteriors3.nii.gz
+
 BrainSegmentationPosteriors4.nii.gz
+
 BrainSegmentationPosteriors5.nii.gz
+
 BrainSegmentationPosteriors6.nii.gz
+
 BrainSegmentationPriorInverseWarped.nii.gz
+
 BrainSegmentationTiledMosaic.png
+
 brainvols.csv
+
 CorticalThickness.nii.gz
+
 CorticalThicknessNormalizedToTemplate.nii.gz
+
 CorticalThicknessTiledMosaic.png
+
 ExtractedBrain0N4.nii.gz
+
 ExtractedTemplateBrain.nii.gz
+
 RegistrationTemplateBrainMask.nii.gz
+
 SubjectToTemplate0GenericAffine.mat
+
 SubjectToTemplate1Warp.nii.gz
+
 SubjectToTemplateInverseWarped.nii.gz
+
 SubjectToTemplateLogJacobian.nii.gz
+
 TemplateToSubject0Warp.nii.gz
+
 TemplateToSubject1GenericAffine.mat
+
 
 To make things easier, I will copy the important files into my main participant directory:
 
-$ cd ~/preprocessing-t1-example/1222_032309/
+$ cd ~/preprocessing-t1-example/
+
 $ cp antsCorticalThickness/BrainExtractionBrain.nii.gz brain.nii.gz
+
 $ cp antsCorticalThickness/BrainExtractionMask.nii.gz mask.nii.gz
+
 $ cp antsCorticalThickness/BrainSegmentation.nii.gz tissue_segmentation.nii.gz
+
 
 To do this in batch form:
 
