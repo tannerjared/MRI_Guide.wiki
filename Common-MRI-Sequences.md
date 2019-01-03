@@ -79,12 +79,12 @@ T2 weighted sequences are part of almost all MRI protocols. Without modification
 
 Read more about [T2 weighted sequences](https://radiopaedia.org/articles/t2-weighted-image?lang=us).
 
-## Fat suppressed
+### Fat suppressed
 In many instances one wants to detect edema in soft tissues which often have significant components of fat. As such suppressing the signal from fat allows fluid, which is of high signal, to stand out. This can be achieved in a number of ways (e.g. chemical fat saturation or STIR) but the end result is the same.
 
 Read more about [fat suppressed sequences](https://radiopaedia.org/articles/fat-suppressed-imaging?lang=us).
 
-## Fluid attenuated
+### Fluid attenuated
 Similarly in the brain, we often want to detect parenchymal edema without the glaring high signal from CSF. To do this we suppress CSF. This sequence is called FLAIR. Importantly, at first glance FLAIR images appear similar to T1 (CSF is dark). The best way to tell the two apart is to look at the gray-white matter. T1 sequences will have gray matter being darker than white matter. T2 weighted sequences, whether fluid attenuated or not, will have white matter being darker than gray matter.
 
 Read more about [FLAIR sequences](https://radiopaedia.org/articles/fluid-attenuation-inversion-recovery?lang=us).
