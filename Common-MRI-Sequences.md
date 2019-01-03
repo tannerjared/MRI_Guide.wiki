@@ -8,14 +8,14 @@ The simplest way to think about the multitude of sequences available on modern s
 * fat suppressed
 * fluid attenuated
 * susceptibility sensitive
-## proton density
+## [Proton density](#PD-weighted-sequences)
 * fat suppressed
-## Diffusion weighted
-## flow sensitive
+## [Diffusion weighted](#Diffusion-weighted-sequences)
+## [Flow sensitive](#Flow-sensitive-sequences)
 * MR angiography
 * MR venography
 * CSF flow studies
-## Miscellaneous
+## [Miscellaneous](#Miscellaneous-sequences)
 * MR cholangiopancreatography (MRCP)
   * a special T2-weighted sequence
 * MR spectroscopy
