@@ -147,7 +147,7 @@ Like most Unix commands, `mkdir` supports *command-line options* which let you a
 
     mkdir -p Outer_directory/Inner_directory
 
-***Note the spaces either side the `-p`!***
+***Note the spaces to either side of the `-p`!***
 
 ------------------------------------------------------------------------
 
