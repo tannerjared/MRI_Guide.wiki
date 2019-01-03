@@ -10,7 +10,7 @@ The simplest way to think about the multitude of sequences available on modern s
 * susceptibility sensitive
 ## proton density
 * fat suppressed
-## diffusion weighted
+## Diffusion weighted
 ## flow sensitive
 * MR angiography
 * MR venography
@@ -56,10 +56,10 @@ The dominant signal intensities of different tissues are:
 
 Read more about [T1 weighted sequences](https://radiopaedia.org/articles/t1-weighted-image?lang=us).
 
-## Contrast enhanced
+### Contrast enhanced
 The most commonly used contrast agents in MRI are gadolinium based. At the concentrations used, these agents have the effect of causing T1 signal to be increased (this is sometimes confusingly referred to as T1 shortening). The contrast is injected intravenously (typically 5-15 mL) and scans are obtained a few minutes after administration. Pathological tissues (tumors, areas of inflammation / infection) will demonstrate accumulation of contrast (mostly due to leaky blood vessels) and therefore appear as brighter than surrounding tissue. Often post contrast T1 sequences are also fat suppressed (see below) to make this easier to appreciate.
 
-## Fat suppression
+### Fat suppression
 Fat suppression (or attenuation or saturation) is a tweak performed on many T1 weighted sequences, to suppress the bright signal from fat. This is performed most commonly in two scenarios:
 
 Firstly, and most commonly, after the administration of gadolinium contrast. This has the advantage of making enhancing tissue easier to appreciate.
@@ -89,7 +89,7 @@ Similarly in the brain, we often want to detect parenchymal edema without the gl
 
 Read more about [FLAIR sequences](https://radiopaedia.org/articles/fluid-attenuation-inversion-recovery?lang=us).
 
-## Susceptibility sensitive sequences
+### Susceptibility sensitive sequences
 Being able to detect blood products or calcium is important in many pathological processes. MRI offers a number of techniques that are sensitive to these sort of compounds. Generally these sequences exploit what is referred to as T2* (T2 star) which is highly sensitive to small perturbations in the local magnetic field. The most sensitive of these sequences is known as susceptibility weighted imaging (SWI) and is also able to distinguish calcium from blood.
 
 Read more about [susceptibility weighted imaging (SWI)](https://radiopaedia.org/articles/susceptibility-weighted-imaging-1?lang=us).
@@ -118,7 +118,7 @@ The dominant signal intensities of different tissues are:
 
 Typically you will find three sets of images when diffusion weighted imaging is performed: DWI, ADC and B=0 images.
 
-## DWI
+### DWI
 When we say "DWI" we usually are referring to what is in better terms an isotropic T2 weighted map as it represents the combination of actual diffusion values and T2 signal.
 
 It is a relatively low resolution image with the following appearance:
@@ -161,22 +161,22 @@ Read more about [CSF flow studies](https://radiopaedia.org/articles/csf-flow-stu
 ## Miscellaneous sequences
 In addition to the aforementioned sequences, novel applications have been developed over the years, largely beyond the scope of this introductory article.
 
-## MR spectroscopy
+### MR spectroscopy
 Different compounds interact with the magnetic field of MRI scanners slightly differently and the amounts of these compounds can be detected in a quantifiable way in a prescribed region of tissue. These can be used to help characterize the tissue to aid in diagnosis or grading of tumors.
 
 Read more about [MR spectroscopy](https://radiopaedia.org/articles/mr-spectroscopy-1?lang=us).
 
-## MR perfusion
+### MR perfusion
 The amount of blood flowing into tissue can also be detected and relatively quantified, generating values such as cerebral blood volume, cerebral blood flow and mean transit time. These values are useful in a number of clinical scenarios, including defining the ischemic penumbra in ischemic stroke, assessing histological grade of certain tumors, or distinguishing radionecrosis from tumor progression.
 
 Read more about [MR perfusion](https://radiopaedia.org/articles/mr-perfusion-weighted-imaging-1?lang=us).
 
-## Functional MRI
+### Functional MRI
 The brain controls its blood flow very tightly and locally. Active tissue demonstrates elevated blood flow and this can be detected.
 
 Read more about [functional MRI](https://radiopaedia.org/articles/functional-mri?lang=us).
 
-## Tractography
+### Tractography
 The structure of tissue (e.g. axons tightly packed together) influences how easily diffusion of water occurs in various directions. This can be detected and the direction of white matter tracts can be implied.
 
 Read more about [tractography](https://radiopaedia.org/articles/diffusion-tensor-mri-imaging-and-fiber-tractography?lang=us).
