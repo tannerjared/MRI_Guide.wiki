@@ -182,4 +182,4 @@ The structure of tissue (e.g. axons tightly packed together) influences how easi
 Read more about [tractography](https://radiopaedia.org/articles/diffusion-tensor-mri-imaging-and-fiber-tractography?lang=us).
 
 # Disclaimer
-This information is used under the Creative Commons Attribution-Non Commercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0) [License](https://creativecommons.org/licenses/by-nc-sa/3.0/). All information is taken from [Radiopaedia](https://radiopaedia.org/articles/mri-sequences-overview).
+This information is reprinted here and used under the Creative Commons Attribution-Non Commercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0) [License](https://creativecommons.org/licenses/by-nc-sa/3.0/). All information and most of the wording is taken directly from [Radiopaedia](https://radiopaedia.org/articles/mri-sequences-overview). I made minor edits but Radiopaedia is responsible for the text.
