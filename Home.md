@@ -1,7 +1,7 @@
 How to Process MRI Images:
 
 1. [Beginner's Guide to Command Line Interface](https://github.com/neured/MRI_Guide/wiki/Introduction-to-the-Command-Line)
-2. [More Introduction to the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
+2. [More about the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
 3. Installation Instructions
     * [Programs](Home)
 4. Preprocessing images
