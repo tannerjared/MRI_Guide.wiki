@@ -4,7 +4,7 @@ How to Process MRI Images:
 2. Installation Instructions
     * [Programs](Home)
 3. Preprocessing T1 images
-     * [Download example files](https://bitbucket.org/njhunsaker/preprocessing-t1-example)
+     * [Download example T1 and resting state fMRI files](https://www.nitrc.org/projects/nyu_trt)
      * [Convert DICOM to NIfTI](preprocessing_dcm2nii)
      * [Align anterior commissure and posterior commisure](preprocessing_acpcdetect)
      * [Correct intensity nonuniformities (bias field)](preprocessing_N4BiasFieldCorrection)
