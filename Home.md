@@ -4,7 +4,7 @@ How to Process MRI Images:
 2. [More Introduction to the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
 3. Installation Instructions
     * [Programs](Home)
-4. Preprocessing T1 images
+4. Preprocessing images
      * [Download example T1 and resting state fMRI files](https://www.nitrc.org/projects/nyu_trt)
      * [Convert DICOM to NIfTI](preprocessing_dcm2nii)
      * [Align anterior commissure and posterior commisure](preprocessing_acpcdetect)
