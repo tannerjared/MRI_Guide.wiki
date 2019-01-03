@@ -33,7 +33,7 @@ You may need to be logged in as root to install many of these programs, dependin
 
 Some of these programs (MANGO, dcmi2nii, mricron, and some executive functions of ANTS) can be installed onto Windows easily, you will quickly find barriers between programs. The scientific community likes to run things on Linux. If you are interested in having these programs on your own computer I suggest a free installation of Linux. Ubuntu, Mint, Debian, CentOS, and others work well. Ubuntu is quite easy and if you aren't fully committed to using just Linux you can run it in a Virtual Machine or partition your drive, which allows you to run Linux or Windows upon restarting your computer each time.
 
-Another option is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows.
+Another option is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows. [Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
 
 * [Firefox](install_firefox)
 * [DICOM Toolkit](install_dcmtk)
@@ -47,5 +47,3 @@ Another option is with Windows 10 and the [Windows Subsystem for Linux](https://
 * [Advanced Normalization Tools](install_ants)
 * [ITK](install_itk)
 * [Convert3D](install_convert3d)
-
-[Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
