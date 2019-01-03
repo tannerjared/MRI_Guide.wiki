@@ -1,10 +1,10 @@
 # Overview
 The simplest way to think about the multitude of sequences available on modern scanners is to divide them according to the dominant influence on the appearance of tissues. This leads to a division of all sequences into proton density (PD) weighted, T1 weighted, T2 weighted, diffusion weighted, flow sensitive and 'miscellaneous'. A number of 'optional add-ons' can also be considered, such as fat or fluid attenuation, or contrast enhancement. This leads to a broad categorization as follows:
 
-## T1
+## [T1](#t1-weighted-sequences)
 * gadolinium enhanced
 * fat suppressed
-## T2
+## [T2](#t2-weighted-sequences)
 * fat suppressed
 * fluid attenuated
 * susceptibility sensitive
