@@ -35,13 +35,20 @@ Some of these programs (MANGO, dcmi2nii, mricron, and some functions of ANTs) ca
 
 Another option mentioned previously is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows. [Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
 
-# Recommended MRI and Related Software
+# Recommended MRI and Useful Software
 * For macOS: [Homebrew](https://brew.sh/)
 * For macOS: [Horos](https://horosproject.org/), a DICOM viewer
+* Cross-platform (macOS, Windows, Linux) DICOM viewer (also has other abilities): [Mango](http://ric.uthscsa.edu/mango/mango.html)
 * [dcm2niix DICOM to NIfTI conversion](https://github.com/rordenlab/dcm2niix)
-* [MATLAB R2014a](install_matlabR2014a)
-* [Git](install_git)
-* [CMake](install_cmake)
-* [C++ Compiler](install_gcc)
-* [Advanced Normalization Tools](install_ants)
-* [Convert3D](install_convert3d)
+* ITK-SNAP
+* Convert3D
+* FSL
+* FreeSurfer
+* MRtrix
+* MATLAB
+* SPM12
+* CONN
+* [Git](https://github.com/neured/MRI_Guide/wiki/Install-Git)
+* CMake
+* C++ Compiler
+* Advanced Normalization Tools
