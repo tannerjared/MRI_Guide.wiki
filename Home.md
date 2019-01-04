@@ -6,7 +6,8 @@ How to Process MRI Images:
     * [Programs](Home)
 4. Preprocessing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
-     * [Download example T1 and resting state fMRI files](https://www.nitrc.org/projects/nyu_trt)
+     * [Download example test-retest multi-modal dataset](https://www.nitrc.org/projects/multimodal/)
+     * [Alternative option for test-retest MRI data](https://www.nitrc.org/projects/nyu_trt)
      * [Convert DICOM to NIfTI](https://github.com/neured/MRI_Guide/wiki/Converting-Dicom-to-NIfTI)
      * [Align anterior commissure and posterior commisure](preprocessing_acpcdetect)
      * [Correct intensity nonuniformities (bias field)](preprocessing_N4BiasFieldCorrection)
