@@ -7,7 +7,7 @@ How to Process MRI Images:
 4. Preprocessing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example T1 and resting state fMRI files](https://www.nitrc.org/projects/nyu_trt)
-     * [Convert DICOM to NIfTI](preprocessing_dcm2nii)
+     * [Convert DICOM to NIfTI](https://github.com/neured/MRI_Guide/wiki/Converting-Dicom-to-NIfTI)
      * [Align anterior commissure and posterior commisure](preprocessing_acpcdetect)
      * [Correct intensity nonuniformities (bias field)](preprocessing_N4BiasFieldCorrection)
      * [Resample images to isotropic voxel size 1](preprocessing_resample)
