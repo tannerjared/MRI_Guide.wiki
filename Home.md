@@ -41,7 +41,7 @@ Another option mentioned previously is with Windows 10 and the [Windows Subsyste
 * For macOS: [Horos](https://horosproject.org/), a DICOM viewer
 * Cross-platform (macOS, Windows, Linux) DICOM viewer (also has other abilities): [Mango](http://ric.uthscsa.edu/mango/mango.html)
 * [dcm2niix DICOM to NIfTI conversion](https://github.com/rordenlab/dcm2niix)
-* ITK-SNAP
+* [ITK-SNAP](https://github.com/neured/MRI_Guide/wiki/ITK-SNAP)
 * Convert3D
 * FSL
 * FreeSurfer
