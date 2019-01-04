@@ -108,7 +108,7 @@ Ctrl-e : Go to the **e**nd of the command.
 
 Ctrl-l : Clear (C-l-ear)
 
-Deletion
+### Deletion
 Now, go to the end of the command using Ctrl-e. You should be at the end of <code>mycatisweird.txt</code>. Suppose you want to edit a different file <code>mycatisawesome.txt</code>. Press Esc-Backspace (or Alt-Backspace) to delete from the cursor to the start of the word. For this particular example you will need to press it twice. Type in <code>mycatisawesome.txt</code>. Your command should look like this now:
 
 ```
@@ -228,7 +228,7 @@ The `grep` command can be used to quickly find text within files, even searching
 ```
 $ grep -ir "text string" *
 ```
-##Loops
+## Loops
 
 A loop is a block of code that proliferates a process over a series of values until certain conditions are met. This can be very useful in quickly performing a common process on a series of files all at once.
 
@@ -316,4 +316,4 @@ You're now in the Nano editor, where you edit text files. If the file is empty, 
 
 ## .sh Files
 
-You can also create a file with the chunk of coding you want and apply ".sh" to the end. If you make such a file in the bin directory you only need to type `source nameoffile.sh` to activate those environment variables in a sessions. This can be far easier than having to retype environment variables in for every session. You also typically need to make the file executable: <code>sudo chmod +x nameoffile.sh</code>
+You can also create a file with the chunk of coding you want and apply ".sh" to the end. If you make such a file in the bin directory you only need to type <code>source nameoffile.sh</code> to activate those environment variables in a sessions. This can be far easier than having to retype environment variables in for every session. You also typically need to make the file executable: <code>sudo chmod +x nameoffile.sh</code>
