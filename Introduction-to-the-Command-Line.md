@@ -138,6 +138,8 @@ The Esc key is called Meta key in Readline parlance. If Esc doesn't work, Alt sh
 
 Instead of learning more sequences, it's better to master these basic sequences (practice!) and then build upon once you are comfortable with these.
 
+## Command line navigation keyboard shortcuts
+
 For reference, a set of commands are below.
 
 ```
@@ -277,27 +279,6 @@ $ for i in $(find . -name "*.txt" -mtime 5)
 # Using history
 
 You can use the `history` command to show a list of all the recently used commands, or the up/down arrows to loop through them. The **Ctrl+R** shortcut key will start a search mode where you can type the first few characters of a command to search through your recent history.
-
-# Using bash shortcut keys
-
-There are a number of very useful shortcut keys you can use in the bash shell, and it pays to master them all. Here's a couple to get you started:
-
-* Tab: Auto-complete files and folder names
-* Ctrl + A: Go to the beginning of the line you are currently typing on
-* Ctrl + E: Go to the end of the line you are currently typing on
-* Ctrl + L: Clears the Screen, similar to the clear command
-* Ctrl + U: Clears the line before the cursor position. If you are at the end of the line, clears the entire line.
-* Ctrl + H: Same as backspace
-* Ctrl + R: Lets you search through previously used commands
-* Ctrl + C: Kill whatever you are running
-* Ctrl + D: Exit the current shell
-* Ctrl + Z: Puts whatever you are running into a suspended background process. fg restores it.
-* Ctrl + W: Delete the word before the cursor
-* Ctrl + K: Clear the line after the cursor
-* Ctrl + T: Swap the last two characters before the cursor
-* Esc + T: Swap the last two words before the cursor
-* Alt + F: Move cursor forward one word on the current line
-* Alt + B: Move cursor backward one word on the current line
 
 # Environment Variables and User Permissions
 
