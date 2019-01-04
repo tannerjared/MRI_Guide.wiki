@@ -25,7 +25,7 @@ You may need to be logged in as root to install many of these programs, dependin
 
 * macOS (10.12+)
      * You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version [XCode](https://developer.apple.com/downloads/index.action#)
-     * In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, talk with your IT administrator. This is generally a good thing to do in any case.
+     * In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, talk with your IT administrator before installing any software (if you have administrator access).
 * [Ubuntu 18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
 * Windows 10 with the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) activated and [Ubuntu](https://www.microsoft.com/store/p/ubuntu/9nblggh4msv6) installed (If you are using Windows it may be easier to log in as the Administrator for all of these downloads)
 
