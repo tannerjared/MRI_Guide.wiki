@@ -8,6 +8,8 @@ Go to the [ITK-SNAP downloads page](http://www.itksnap.org/pmwiki/pmwiki.php?n=D
 
 There are two options. If you want the non-beta release (version 3.6) the best approach is to use NeuroDebian.
 
+## NeuroDebian
+
 If you don't want to install NeuroDebian as your main (Linux) OS (it's great but I prefer Ubuntu), an option is to add the appropriate repositories. The following information is specific to Ubuntu 18.04 but you can get specific instructions for other OSes [here](http://neuro.debian.net/install_pkg.html?p=cde)
 
 You can enable NeuroDebian on your system by simply copying and pasting the following two commands into a terminal window. This will add the NeuroDebian repository to your native package management system, and you will be able to install neuroscience software the same way as any other package.
@@ -24,6 +26,8 @@ Now you can update the package index and you are ready to install packages. Simp
 `sudo apt-get update`
 
 You are ready to go – enjoy NeuroDebian!
+
+## Alternative (also works for the beta version)
 
 Another option is if you want the latest ITKSNAP beta, you can download it from NITRC (this link is via the ITKSNAP website).
 
