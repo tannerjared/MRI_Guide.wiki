@@ -5,6 +5,7 @@ How to Process MRI Images:
 3. Installation Instructions
     * [Programs](Home)
 4. Preprocessing images
+     * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example T1 and resting state fMRI files](https://www.nitrc.org/projects/nyu_trt)
      * [Convert DICOM to NIfTI](preprocessing_dcm2nii)
      * [Align anterior commissure and posterior commisure](preprocessing_acpcdetect)
