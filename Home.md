@@ -19,21 +19,21 @@ How to Process MRI Images:
 
 # Before You Begin
 
-You may need to be logged in as root to install many of these programs, depending on the permissions of the directory on which you are installing. The following are specifics about the operation system in which programs were installed: 
+You may need to be logged in as root to install many of these programs, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
 
 **Version Notes**
 
-* Mac OS X Lion (10.7)
-     * You should install Xcode first before beginning any of these other tasks. Depending on your OS version, [Xcode 4.6 was installed](https://developer.apple.com/downloads/index.action#)
-     * In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528).
-* Red Hat Enterprise Linux Server Release 6.2 (Santiago)
-* Windows 7 (If you are using Windows it may be easier to log in as the Administrator for all of these downloads)
+* macOS (10.12+)
+     * You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version [XCode](https://developer.apple.com/downloads/index.action#)
+     * In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, talk with your IT administrator. This is generally a good thing to do in any case.
+* [Ubuntu 18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
+* Windows 10 with the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) activated and [Ubuntu](https://www.microsoft.com/store/p/ubuntu/9nblggh4msv6) installed (If you are using Windows it may be easier to log in as the Administrator for all of these downloads)
 
 **Attention Windows Users**
 
-Some of these programs (MANGO, dcmi2nii, mricron, and some executive functions of ANTS) can be installed onto Windows easily, you will quickly find barriers between programs. The scientific community likes to run things on Linux. If you are interested in having these programs on your own computer I suggest a free installation of Linux. Ubuntu, Mint, Debian, CentOS, and others work well. Ubuntu is quite easy and if you aren't fully committed to using just Linux you can run it in a Virtual Machine or partition your drive, which allows you to run Linux or Windows upon restarting your computer each time.
+Some of these programs (MANGO, dcmi2nii, mricron, and some functions of ANTs) can be installed onto Windows easily but you will quickly find barriers between programs. The neuroimaging community likes to run things on Linux or macOS (although SPM runs well on Windows so many people who do only fMRI research use Windows). If you are interested in having these programs on your own computer I suggest a free installation of Linux. Ubuntu, Mint, Debian, CentOS, and others work well. Ubuntu is quite easy to use and learn and if you aren't fully committed to using just Linux you can run it in a [Virtual Machine](https://help.ubuntu.com/community/VirtualMachines) or partition your drive to [dual boot](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557), which allows you to run Linux or Windows upon restarting your computer each time.
 
-Another option is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows. [Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
+Another option mentioned previously is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows. [Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
 
 * [Firefox](install_firefox)
 * [DICOM Toolkit](install_dcmtk)
