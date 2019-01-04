@@ -2,18 +2,18 @@ How to Process MRI Images:
 
 1. [Beginner's Guide to Command Line Interface](https://github.com/neured/MRI_Guide/wiki/Introduction-to-the-Command-Line)
 2. [More about the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
-3. Installation Instructions
+3. [NITRC](https://www.nitrc.org/top/toplist.php?type=downloads), a source for neuroimaging software and data.
+4. Installation Instructions
     * [Programs](Home)
-4. Preprocessing images
+5. Preprocessing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example test-retest multi-modal dataset](https://www.nitrc.org/projects/multimodal/)
      * [Alternative option for test-retest MRI data](https://www.nitrc.org/projects/nyu_trt)
      * [Convert DICOM to NIfTI](https://github.com/neured/MRI_Guide/wiki/Converting-Dicom-to-NIfTI)
-     * [Align anterior commissure and posterior commisure](preprocessing_acpcdetect)
-     * [Correct intensity nonuniformities (bias field)](preprocessing_N4BiasFieldCorrection)
+     * Correct intensity nonuniformities (bias field)
      * [Resample images to isotropic voxel size 1](preprocessing_resample)
      * [Brain Extraction and Tissue Segmentation](preprocessing_antscorticalthickness)
-5. Hippocampus Segmentation
+6. Hippocampus Segmentation
      * [Placing Landmarks](hpc_landmarks)
 
 ---------------------------------------
