@@ -6,7 +6,7 @@ How to Process MRI Images:
 4. [Before you begin](https://github.com/neured/MRI_Guide/wiki#before-you-begin)
      * [macOS](https://github.com/neured/MRI_Guide/wiki#macos-1012)
      * [Linux](https://github.com/neured/MRI_Guide/wiki#linux)
-     * Windows 10(#windows-10)
+     * [Windows 10](#windows-10)
 5. Preprocessing and processing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example test-retest multi-modal dataset](https://www.nitrc.org/projects/multimodal/)
