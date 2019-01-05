@@ -1,3 +1,9 @@
+# What is Git?
+
+Git is a free and open source distributed version control system (VCS). VCS is a subset of software configuration management (SCM). Think of Git as a way to track everything that's ever been done to a file. This isn't strictly true but it provides [data assurances](https://git-scm.com/about/info-assurance). Git can handle projects of any size.
+
+For our purposes, it provides easy access to some neuroimaging software.
+
 # Linux
 
 You can check to see if you have git installed already on your system:
