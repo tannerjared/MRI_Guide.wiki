@@ -26,7 +26,7 @@ Generally neuroimaging computing is done on Linux or macOS. You may need to be l
 
 ## macOS (10.12+)
 
-You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version [XCode](https://developer.apple.com/downloads/index.action#)
+You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version. Read more about [XCode](https://developer.apple.com/downloads/index.action#).
 
 In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
 
