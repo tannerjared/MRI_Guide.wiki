@@ -88,11 +88,13 @@ If you want to make sure a particular package does not upgrade (could be importa
 
 `brew pin mrtrix3`
 
-# Ubuntu
+# Linux
 
-I strongly recommend you stick with versions of Ubuntu that have long-term support (LTS). The current LTS release is [18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/). Some neuroimaging software might not work with newer OS versions (e.g., 18.10; I tried with 18.10 and while some tools worked well, others like FSL had some issues).
+There are many 'flavors' of Linux. I strongly recommend using Debian or a Debian-based distribution. There are [many active ones](https://distrowatch.com/search.php?basedon=Debian&status=Active#distrosearch) to choose from. To simplify, I recommend Ubuntu, Mint, or Debian. Ubuntu is quite easy to use and learn. I strongly recommend you stick with versions of Ubuntu that have long-term support (LTS). The current LTS release is [18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/). Some neuroimaging software might not work with newer OS versions (e.g., 18.10; I tried with 18.10 and while some tools worked well, others like FSL had some issues).
 
-I recommend similar tools for Linux as for macOS.
+CentOS, Red Hat, and others work well but my experience is with Debian-based distributions so all my instructions are Debian(-based) specific. 
+
+Similar base tools are recommended for Linux as for macOS.
 
 ## Git
 
@@ -158,7 +160,7 @@ With the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/
 
 ### Notes Regarding Windows
 
-Some imaging programs (MANGO, dcm2nii, mricron, and some functions of ANTs) can be installed onto Windows easily but you will quickly find barriers between programs. The neuroimaging community likes to run things on Linux or macOS (although SPM runs well on Windows so many people who do only fMRI research use Windows). If you are interested in having these programs on your own computer I suggest a free installation of Linux. Ubuntu, Mint, Debian, CentOS, and others work well. Ubuntu is quite easy to use and learn. If you aren't fully committed to using just Linux you can run it in a [Virtual Machine](https://help.ubuntu.com/community/VirtualMachines) or partition your drive to [dual boot](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557), which allows you to run Linux or Windows upon restarting your computer each time. [NeuroDebian](http://neuro.debian.net/) is a VM that can be installed and run without too much difficulty. I won't reproduce the installation instructions here.
+Some imaging programs (MANGO, dcm2nii, mricron, and some functions of ANTs) can be installed onto Windows easily but you will quickly find barriers between programs. The neuroimaging community likes to run things on Linux or macOS (although SPM runs well on Windows so many people who do only fMRI research use Windows). If you are interested in having these programs on your own computer I suggest a free installation of Linux. If you aren't fully committed to using just Linux you can run it in a [Virtual Machine](https://help.ubuntu.com/community/VirtualMachines) or partition your drive to [dual boot](https://hackernoon.com/installing-ubuntu-18-04-along-with-windows-10-dual-boot-installation-for-deep-learning-f4cd91b58557), which allows you to run Linux or Windows upon restarting your computer each time. [NeuroDebian](http://neuro.debian.net/) is a VM that can be installed and run without too much difficulty. I won't reproduce the installation instructions here.
 
 Another option mentioned previously is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows. [Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
 
