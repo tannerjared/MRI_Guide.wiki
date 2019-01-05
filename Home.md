@@ -22,7 +22,7 @@ How to Process MRI Images:
 
 # Before You Begin
 
-Generally neuroimaging computing is done on Linux or macOS. You may need to be **logged in as root to install many of these programs**, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
+Neuroimaging computing is generally done on Linux or macOS. You may need to be **logged in as root to install many of these programs**, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
 
 # macOS (10.12+)
 
