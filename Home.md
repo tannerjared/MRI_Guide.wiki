@@ -72,6 +72,20 @@ Install it like this by pasting and running this in Terminal
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
+Then you are ready to install applications/packages you might need.
+
+Don't do this now but here's an example of how it is used to install.
+
+`brew install eigen` (this is a dependency if you install [MRtrix](https://mrtrix.readthedocs.io/en/latest/installation/mac_install.html)).
+
+Then later, if you want to make sure applications and packages are up-to-date you can run the following commands.
+
+`brew update && brew upgrade`
+
+If you want to make sure a particular package does not upgrade (could be important to make neuroimaging reproducible and even valid), you can "pin" it.
+
+`brew pin mrtrix3`
+
 # [Ubuntu 18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
 
 # Windows 10
