@@ -9,6 +9,7 @@ How to Process MRI Images:
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example test-retest multi-modal dataset](https://www.nitrc.org/projects/multimodal/)
      * [Alternative option for test-retest MRI data](https://www.nitrc.org/projects/nyu_trt)
+     * [More public datasets](https://openneuro.org/)
      * [Convert DICOM to NIfTI](https://github.com/neured/MRI_Guide/wiki/Converting-Dicom-to-NIfTI)
      * [BIDS and dcm2bids](https://github.com/neured/MRI_Guide/wiki/BIDS-Format): Structuring your data sets
      * Correct intensity nonuniformities (bias field)
