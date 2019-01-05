@@ -3,9 +3,9 @@ How to Process MRI Images:
 1. [Beginner's Guide to Command Line Interface](https://github.com/neured/MRI_Guide/wiki/Introduction-to-the-Command-Line)
 2. [More about the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
 3. [NITRC](https://www.nitrc.org/top/toplist.php?type=downloads), a source for neuroimaging software and data.
-4. [Before you begin](https://github.com/neured/MRI_Guide/wiki#before-you-begin)
-     * [macOS](https://github.com/neured/MRI_Guide/wiki#macos-1012)
-     * [Linux](https://github.com/neured/MRI_Guide/wiki#linux)
+4. [Before you begin](#before-you-begin)
+     * [macOS](#macos-1012)
+     * [Linux](#linux)
      * [Windows 10](#windows-10)
 5. Preprocessing and processing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
