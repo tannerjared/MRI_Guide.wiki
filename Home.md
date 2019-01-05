@@ -2,12 +2,13 @@ To process MRI data, it's best to have an understanding of the command line (typ
 
 1. [Beginner's Guide to Command Line Interface](https://github.com/neured/MRI_Guide/wiki/Introduction-to-the-Command-Line)
 2. [More about the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
-3. [NITRC](https://www.nitrc.org/top/toplist.php?type=downloads), a source for neuroimaging software and data.
-4. [Before you begin](#before-you-begin)
+3. [Introduction to bash scripting for neuroimaging](https://github.com/neured/MRI_Guide/wiki/Introduction-to-Bash-scripting-for-Neuroimaging)
+4. Great source of neuroimaging tools and data: [NITRC](https://www.nitrc.org/top/toplist.php?type=downloads)
+5. [Before you begin](#before-you-begin)
      * [macOS](#macos-1012)
      * [Linux](#linux)
      * [Windows 10](#windows-10)
-5. Preprocessing and processing images
+6. Preprocessing and processing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example test-retest multi-modal dataset](https://www.nitrc.org/projects/multimodal/)
      * [Alternative option for test-retest MRI data](https://www.nitrc.org/projects/nyu_trt)
@@ -17,8 +18,6 @@ To process MRI data, it's best to have an understanding of the command line (typ
      * Correct intensity nonuniformities (bias field)
      * [Resample images to isotropic voxel size 1](preprocessing_resample)
      * [Brain Extraction and Tissue Segmentation](preprocessing_antscorticalthickness)
-6. Hippocampus Segmentation
-     * [Placing Landmarks](hpc_landmarks)
 
 ---------------------------------------
 
