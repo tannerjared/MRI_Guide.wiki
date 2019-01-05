@@ -164,7 +164,7 @@ Some imaging programs (MANGO, dcm2nii, mricron, and some functions of ANTs) can 
 
 Another option mentioned previously is with Windows 10 and the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Follow those instructions to get this useful tool installed. Once you enable the WSL, you can easily install your Linux distribution of choice. There are some limitations to the WSL relative to a "pure" installation of Linux but it gives access to a number of the tools previously unusable in Windows. [Windows Subsystem for Linux Documentation](https://github.com/neured/MRI_Guide/wiki/Windows-Subsystem-for-Linux)
 
-Now you should be able to follow most/all of the instructions for Ubuntu.
+Now you should be able to follow most/all of the [instructions for Ubuntu](#linux).
 
 # Recommended MRI and Useful Software
 * For macOS: [Homebrew](https://brew.sh/)
