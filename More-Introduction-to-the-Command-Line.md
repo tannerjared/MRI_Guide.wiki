@@ -552,6 +552,7 @@ You will often want to search files to find lines that match a certain pattern. 
 <!-- -->
 
 `grep was opening_lines.txt`
+    
     The Galactic Empire was dying.
     It was a pleasure to burn.
     It was a bright, cold day in April, and the clocks were striking thirteen.
@@ -561,6 +562,7 @@ You will often want to search files to find lines that match a certain pattern. 
     Marley was dead, to begin with.
 
 `grep -v was opening_lines.txt`
+    
     Call me Ishmael.
     The primroses were over.
     Now is the winter of our discontent.
@@ -569,13 +571,16 @@ You will often want to search files to find lines that match a certain pattern. 
     I am an invisible man.
 
 `grep all opening_lines.txt`
+    
     Call me Ishmael.
 
 `grep -i all opening_lines.txt`
+    
     Call me Ishmael.
     All children, except one, grow up.
 
 `grep in opening_lines.txt`
+    
     Now is the winter of our discontent.
     The Galactic Empire was dying.
     In a hole in the ground there lived a hobbit.
@@ -584,14 +589,17 @@ You will often want to search files to find lines that match a certain pattern. 
     Marley was dead, to begin with.
 
 `grep -w in opening_lines.txt`
+    
     In a hole in the ground there lived a hobbit.
     It was a bright, cold day in April, and the clocks were striking thirteen.
 
 `grep -w o.. opening_lines.txt`
+    
     Now is the winter of our discontent.
     All children, except one, grow up.
 
 `grep [aeiou]t opening_lines.txt`
+    
     In a hole in the ground there lived a hobbit.
     It was love at first sight.
     It was the day my grandmother exploded.
@@ -599,6 +607,7 @@ You will often want to search files to find lines that match a certain pattern. 
     Marley was dead, to begin with.
 
 `grep -w -i [aeiou]t opening_lines.txt`
+    
     It was a pleasure to burn.
     It was a bright, cold day in April, and the clocks were striking thirteen.
     It was love at first sight.
