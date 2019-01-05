@@ -39,6 +39,9 @@ You should install the XCode Command Line Tools before beginning any of these ot
 
 If you don't have the command line tools installed it will prompt you to install them (requires admin access). You can also install XCode if you wish. I often use it when I'm writing scripts but there are many other options. The version of XCode will vary, depending on your OS version. Read more about [XCode](https://developer.apple.com/downloads/index.action#).
 
+You can also install the Xcode command line tools using the following command
+`xcode-select --install`
+
 ## Git
 
 If you ran the command listed above, you have git installed. You can also visit [this link](https://github.com/neured/MRI_Guide/wiki/Install-Git) for more instructions, including for other operating systems.
