@@ -22,17 +22,59 @@ How to Process MRI Images:
 
 # Before You Begin
 
-Generally neuroimaging computing is done on Linux or macOS. You may need to be logged in as root to install many of these programs, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
+Generally neuroimaging computing is done on Linux or macOS. You may need to be **logged in as root to install many of these programs**, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
 
-## macOS (10.12+)
+# macOS (10.12+)
 
-You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version. Read more about [XCode](https://developer.apple.com/downloads/index.action#).
+In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). You can also install a number of tools using the command line with superuser access: `sudo`. If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
 
-In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
+Before installing any neuroimaging software, there are some tools you should make sure are on your computer first.
 
-## [Ubuntu 18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
+## XCode Command Line Tools
 
-## Windows 10
+You should install the XCode Command Line Tools before beginning any of these other tasks. Probably the easiest way to install these tools is to run the following command
+
+`git --version`
+
+If you don't have the command line tools installed it will prompt you to install them (requires admin access). You can also install XCode if you wish. I often use it when I'm writing scripts but there are many other options. The version of XCode will vary, depending on your OS version. Read more about [XCode](https://developer.apple.com/downloads/index.action#).
+
+## Git
+
+If you ran the command listed above, you have git installed. You can also visit [this link](https://github.com/neured/MRI_Guide/wiki/Install-Git) for more instructions, including for other operating systems.
+
+## Text/Code Editor
+
+While you can use TextEdit that's built into macOS, it has limitations because it is a pure text editor. It is fast and lightweight though so I use it for most of my quick work. Many people use Vim but it has a steep learning curve and is not user-friendly. I don't recommend it to novices.
+
+One cross-platform option is [Atom](https://atom.io/). Installation instructions for the Mac are [here](https://flight-manual.atom.io/getting-started/sections/installing-atom/#platform-mac). While this has more features than you'll need for simple Bash scripting (we'll cover that later), it gives you a solid platform to work on.
+
+There are many other options so explore a little to see which editor fits you and your needs. To find options perform a web search for `code editor`.
+
+## Pip
+
+[Pip](https://www.w3schools.com/python/python_pip.asp) is a package manager for [Python](https://www.python.org).
+
+On macOS you can install it like this in Terminal
+
+`easy_install pip`
+
+Or, you might need to run it with administrator privileges
+
+`sudo easy_install pip`
+
+We will use this to install some neuroimaging software.
+
+## Homebrew
+
+[Homebrew](https://brew.sh/) is a general package manager for the command line in macOS. It allows some software to be easily installed and updated (it's essentially a command line version of the App Store).
+
+Install it like this by pasting and running this in Terminal
+
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+# [Ubuntu 18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
+
+# Windows 10
 
 With the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) activated and [Ubuntu](https://www.microsoft.com/store/p/ubuntu/9nblggh4msv6) installed you can use many common MRI applications. If you are using Windows it may be easier to log in as the Administrator for all of these downloads. If you are using a managed computer, you will likely need your IT administrator to install any software.
 
