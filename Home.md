@@ -25,11 +25,16 @@ How to Process MRI Images:
 Generally neuroimaging computing is done on Linux or macOS. You may need to be logged in as root to install many of these programs, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
 
 ## macOS (10.12+)
-     * You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version [XCode](https://developer.apple.com/downloads/index.action#)
-     * In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
+
+You should install XCode first before beginning any of these other tasks. The version of XCode will vary, depending on your OS version [XCode](https://developer.apple.com/downloads/index.action#)
+
+In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
+
 ## [Ubuntu 18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
+
 ## Windows 10
-     * With the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) activated and [Ubuntu](https://www.microsoft.com/store/p/ubuntu/9nblggh4msv6) installed you can use many common MRI applications. If you are using Windows it may be easier to log in as the Administrator for all of these downloads. If you are using a managed computer, you will likely need your IT administrator to install any software.
+
+With the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) activated and [Ubuntu](https://www.microsoft.com/store/p/ubuntu/9nblggh4msv6) installed you can use many common MRI applications. If you are using Windows it may be easier to log in as the Administrator for all of these downloads. If you are using a managed computer, you will likely need your IT administrator to install any software.
 
 ### Notes Regarding Windows
 
