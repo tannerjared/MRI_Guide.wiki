@@ -8,7 +8,8 @@ To process MRI data, it's best to have an understanding of the command line (typ
      * [macOS](#macos-1012)
      * [Linux](#linux)
      * [Windows 10](#windows-10)
-6. Preprocessing and processing images
+6. [Sample of available MRI analysis tools](https://github.com/neured/MRI_Guide/wiki/MRI-Analysis-Tools)
+7. Preprocessing and processing images
      * [MRI File Formats](https://github.com/neured/MRI_Guide/wiki/MRI-File-Formats)
      * [Download example test-retest multi-modal dataset](https://www.nitrc.org/projects/multimodal/)
      * [Alternative option for test-retest MRI data](https://www.nitrc.org/projects/nyu_trt)
