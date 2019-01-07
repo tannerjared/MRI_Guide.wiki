@@ -495,11 +495,19 @@ The `ls -l` option shows us a long listing, which includes the size of the file 
 25: Editing small text files with nano
 --------------------------------------
 
-Nano is a lightweight editor installed on most Unix systems. There are many more powerful editors (such as ‘emacs’ and ‘vi’), but these have steep learning curves. Nano is very simple. You can edit (or create) files by typing:
+Nano is a lightweight editor installed on most Unix systems. There are many more powerful editors (such as ‘emacs’ and ‘vi’), but these have steep learning curves. Nano is very simple.
 
-    nano opening_lines.txt
+First save some text in a text file using a new command:
 
-You should see something like the following appear in your terminal (except what you see will be empty, unless you happened to have a non-empty text file named `opening_lines.txt` in your current directory:
+`echo The cats rushed over to meet the puppy. | tee -a cats.txt`
+
+This prints the phrase "The cats rushed over to meet the puppy." to the command line and then 'pipes' ( | ) - or transfers - that text into the command `tee -a cats.txt`. This creates and saves a text file named "cats" in the current directory.
+
+You can edit (or create) files by typing:
+
+    nano cats.txt
+
+You should see something like the following appear in your terminal:
 
 ![](https://user-images.githubusercontent.com/46349915/50650809-8897e600-0f4f-11e9-8acf-280e7a3fc34f.png)
 The bottom of the nano window shows you a list of simple commands which are all accessible by typing ‘Control’ plus a letter. E.g. Control + X exits the program.
