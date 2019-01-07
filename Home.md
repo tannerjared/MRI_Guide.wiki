@@ -15,7 +15,7 @@ To process MRI data, it's best to have an understanding of the command line (typ
      * [More public datasets](https://openneuro.org/)
      * [Convert DICOM to NIfTI](https://github.com/neured/MRI_Guide/wiki/Converting-Dicom-to-NIfTI)
      * [BIDS and dcm2bids](https://github.com/neured/MRI_Guide/wiki/BIDS-Format): Structuring your data sets
-     * Correct intensity nonuniformities (bias field)
+     * [Correct intensity nonuniformities (bias field)](https://github.com/neured/MRI_Guide/wiki/Bias-Field-Correction)
      * [Resample images to isotropic voxel size 1](preprocessing_resample)
      * [Brain Extraction and Tissue Segmentation](preprocessing_antscorticalthickness)
 
