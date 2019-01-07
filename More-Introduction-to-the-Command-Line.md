@@ -499,7 +499,7 @@ Nano is a lightweight editor installed on most Unix systems. There are many more
 
     nano opening_lines.txt
 
-You should see the following appear in your terminal:
+You should see something like the following appear in your terminal (except what you see will be empty, unless you happened to have a non-empty text file named `opening_lines.txt` in your current directory:
 
 ![](https://user-images.githubusercontent.com/46349915/50650809-8897e600-0f4f-11e9-8acf-280e7a3fc34f.png)
 The bottom of the nano window shows you a list of simple commands which are all accessible by typing ‘Control’ plus a letter. E.g. Control + X exits the program.
