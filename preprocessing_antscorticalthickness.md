@@ -17,15 +17,16 @@ But again, tissue segmentation tends to reduce in accuracy with children brains 
 ****Before you begin****
 
 You will need to set the environmental variables when you want to use the program, if you haven't already:
-
-<code>$ export ANTSPATH=/usr/local/antsbin/bin/</code>
-<code>$ PATH=${ANTSPATH}:${PATH}</code>
+```
+$ export ANTSPATH=/usr/local/antsbin/bin/
+$ PATH=${ANTSPATH}:${PATH}
+```
 
 Using ANTs Cortical Thickness for the first time
 
 To run the program, you should be able to type in a new Terminal window to see the available options:
 
-<code>$ ./antsCorticalThickness.sh </code>
+`$ antsCorticalThickness.sh`
 
 antsCorticalThickness.sh performs T1 anatomical brain processing where the following steps are currently applied:
 
