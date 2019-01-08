@@ -32,6 +32,10 @@ In order to have access to root user you have to directly enable the option, [fo
 
 Before installing any neuroimaging software, there are some tools you should make sure are on your computer first.
 
+## XQuartz
+
+[Download](https://www.xquartz.org) and install XQuartz, which is an X window system (underlying libraries for deploying some command line/Linux graphical user interfaces). 
+
 ## XCode Command Line Tools
 
 You should install the XCode Command Line Tools before beginning any of these other tasks. Probably the easiest way to install these tools is to run the following command
