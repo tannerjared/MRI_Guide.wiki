@@ -9,14 +9,14 @@ If you need neuro software/tools or neuroimaging data, [NITRC is a great resourc
 [NeuroDebian](http://neuro.debian.net) is a Linux repository that provides a large collection of popular neuroscience research software for the Debian operating system as well as Ubuntu and other derivatives. Popular packages include AFNI, FSL, PyMVPA and many others.
 
 # MR image viewers (could also be useful for creating manual regions of interest)
-* [Horos (OS X/MacOS specific)](https://www.horosproject.org)
+* [Horos (OS X/macOS specific)](https://www.horosproject.org)
 * [MRICron](https://www.nitrc.org/projects/mricron)
 * [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php)
 * [3D Slicer (much more than just a viewer)](https://www.slicer.org)
 
 # Structural T1 cortical and subcortical analyses
  
-* FreeSurfer: http://freesurfer.net.
+* FreeSurfer: http://freesurfer.net
     * [Tutorials to get you started](http://surfer.nmr.mgh.harvard.edu/fswiki/Tutorials) 
          * [More tutorials](http://surfer.nmr.mgh.harvard.edu/fswiki/FsTutorial)
     * [Recordings of the FreeSurfer training course](https://www.youtube.com/channel/UCruQerP8aa-gYttXkAcyveA/videos)
