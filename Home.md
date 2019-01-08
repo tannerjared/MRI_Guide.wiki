@@ -26,7 +26,7 @@ To process MRI data, it's best to have an understanding of the command line (typ
 
 Neuroimaging computing is generally done on Linux or macOS. You may need to be **logged in as root to install many of these programs**, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
 
-# macOS (10.12+)
+# macOS
 
 In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). You can also install a number of tools using the command line with superuser access: `sudo`. If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
 
