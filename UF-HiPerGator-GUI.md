@@ -1,0 +1,1 @@
+The University of Florida has a large cluster computer called [HiPerGator](https://www.rc.ufl.edu/services/hipergator/). Access comes through hardware or service agreements. Those who have access can use a GUI for some applications through the following link: https://ood.rc.ufl.edu
