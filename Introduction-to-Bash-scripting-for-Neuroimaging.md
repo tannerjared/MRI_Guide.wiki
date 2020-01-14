@@ -4,7 +4,7 @@ Images DICOMS >> NiFTI >> motion (eddy current) correction >> skull stripping >>
 
 Every Bash script must start with the following:
 
-`#! /bin/sh`
+`#!/bin/sh`
 
 After that you can do whatever you need to do.
 
@@ -13,7 +13,7 @@ Placing a “#” (without the parentheses) at the beginning of a line comments 
 Let’s have a sample script now that will convert a bunch of brains from FreeSurfer into Niftis, skull strip them, and then register them to preexisting diffusion scans. Note: this is not an example of best practices for bash scripting. My scripts are about minimizing time spent on repetitive tasks and reproducibility of research results. Scripts written for broader (external) use can have improved structure.
 
 ```
-#! /bin/sh
+#!/bin/sh
 
 #Created by Jared Tanner on 08/03/2010
 
