@@ -1,4 +1,4 @@
-To process MRI data, it's best to have an understanding of the command line (typically [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell))). You also need a computer with the relevant applications you will use. This guide will provide a broad introduction to structural and functional MRI analyses. This is a work in progress so a lot will change over time.
+To process MRI data, it's best to have an understanding of the command line (typically [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell))). You also need a computer with the relevant applications you will use. This guide will provide a broad introduction to structural and functional MRI analyses. This is a work in progress so a lot will change over time. It is not necessary to follow this order. Guide 2 is a better introduction than 1 so it might be preferable to start there.
 
 1. [Beginner's Guide to Command Line Interface](https://github.com/neured/MRI_Guide/wiki/Introduction-to-the-Command-Line)
 2. [More about the Command Line Interface](https://github.com/neured/MRI_Guide/wiki/More-Introduction-to-the-Command-Line)
