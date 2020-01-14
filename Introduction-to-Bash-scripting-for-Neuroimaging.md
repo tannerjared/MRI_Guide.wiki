@@ -10,7 +10,7 @@ After that you can do whatever you need to do.
 
 Placing a “#” (without the parentheses) at the beginning of a line comments out the whole line (makes it non-functional). This is a good way to explain what you are doing in the script so if you go and edit the script or if someone else does, it is obvious what you were doing. The best scripts have descriptive comments.
 
-Let’s have a sample script now that will convert a bunch of brains from FreeSurfer into Niftis, skull strip them, and then register them to preexisting diffusion scans.
+Let’s have a sample script now that will convert a bunch of brains from FreeSurfer into Niftis, skull strip them, and then register them to preexisting diffusion scans. Note: this is not an example of best practices for bash scripting. My scripts are about minimizing time spent on repetitive tasks and reproducibility of research results. Scripts written for broader (external) use can have improved structure.
 
 ```
 #! /bin/sh
@@ -74,7 +74,7 @@ echo All done! Exiting script.
 exit 0
 ```
 
-That’s a very simple script that I just wrote in about 10 minutes; it's not great but it gets the job done and makes all your work reproducible. I’ll explain a few of the commands.
+That’s a very simple script written in about 10 minutes. It is not great scripting but it gets the job done and makes all your work reproducible. I’ll explain a few of the commands.
 
 `cp` = copy [initial location] [target location]
 
