@@ -24,7 +24,7 @@ Building from source is also possible. Please refer to the [dcm2niix documentati
 ### Dependencies
 
 * Python 2 or 3 with the future module, pip will install it automatically
-* dcm2niix : DICOM to NIfTI conversion tool.
+* dcm2niix: DICOM to NIfTI conversion tool.
 
 dcm2bids installation with pip
 
