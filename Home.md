@@ -30,7 +30,7 @@ Neuroimaging computing is generally done on Linux or macOS. You may need to be *
 
 In order to have access to root user you have to directly enable the option, [for instructions refer to this page here](http://support.apple.com/kb/ht1528). You can also install a number of tools using the command line with superuser access: `sudo`. If you are on a university or company managed computer, it's a good idea to talk with your IT administrator before installing any software (if you have administrator access).
 
-Before installing any neuroimaging software, there are some tools you should make sure are on your computer first.
+Before installing any neuroimaging software, there are some tools that are helpful to have on your computer first.
 
 ## XQuartz
 
@@ -56,9 +56,9 @@ If you ran the command listed above, you have git installed. You can also visit 
 
 While you can use TextEdit that's built into macOS, it has limitations because it is a pure text editor. It is fast and lightweight though so I use it for most of my quick work. Many people use Vim but it has a steep learning curve and is not user-friendly. I don't recommend it to novices.
 
-One cross-platform option is [Atom](https://atom.io/). Installation instructions for the Mac are [here](https://flight-manual.atom.io/getting-started/sections/installing-atom/#platform-mac). While this has more features than you'll need for simple Bash scripting (we'll cover that later), it gives you a solid platform to work on.
+One free cross-platform option is [Atom](https://atom.io/). Installation instructions for the Mac are [here](https://flight-manual.atom.io/getting-started/sections/installing-atom/#platform-mac). While this has more features than you'll need for simple Bash scripting, it gives you a solid platform to work on.
 
-There are many other options so explore a little to see which editor fits you and your needs. To find options perform a web search for `code editor`.
+Another free option is [Visual Studio Code](https://code.visualstudio.com). There are many other options so explore a little to see which editor fits you and your needs. To find options perform a web search for `code editor`.
 
 ## Pip
 
@@ -98,7 +98,7 @@ If you want to make sure a particular package does not upgrade (could be importa
 
 # Linux
 
-There are many 'flavors' of Linux. I strongly recommend using Debian or a Debian-based distribution. There are [many active ones](https://distrowatch.com/search.php?basedon=Debian&status=Active#distrosearch) to choose from. To simplify, I recommend Ubuntu, Mint, or Debian. Ubuntu is quite easy to use and learn. I strongly recommend you stick with versions of Ubuntu that have long-term support (LTS). The current LTS release is [18.04.1 (Bionic Beaver)](http://releases.ubuntu.com/18.04/). Some neuroimaging software might not work with newer OS versions (e.g., 18.10; I tried with 18.10 and while some tools worked well, others like FSL had some issues).
+There are many 'flavors' of Linux. I strongly recommend using Debian or a Debian-based distribution. There are [many active ones](https://distrowatch.com/search.php?basedon=Debian&status=Active#distrosearch) to choose from. To simplify, I recommend Ubuntu, Mint, or Debian. Ubuntu is quite easy to use and learn. I strongly recommend you stick with versions of Ubuntu that have long-term support (LTS). The current LTS release is [18.04.3 (Bionic Beaver)](http://releases.ubuntu.com/18.04/). Some neuroimaging software might not work with newer OS versions (e.g., 18.10; I tried with 18.10 and while some tools worked well, others like FSL had issues). I recommend sticking with more stable Linux versions rather than the newest versions.
 
 CentOS, Red Hat, and others work well but my experience is with Debian-based distributions so all my instructions are Debian(-based) specific. 
 
@@ -156,7 +156,7 @@ You are ready to go – enjoy NeuroDebian!
 
 For a complete list of packages available now, check [this link](http://neuro.debian.net/pkglists/toc_all_pkgs.html#toc-all-pkgs).
 
-For example, if you wanted to install AFNI (not otherwise covered on this site, although some of its tools are very useful for other purposes), you could enter the following command
+For example, if you wanted to install AFNI (not otherwise covered on this site, although its tools are useful), you could enter the following command
 
 `sudo apt install afni`
 
