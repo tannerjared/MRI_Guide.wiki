@@ -406,23 +406,23 @@ or you can install from source
 
 System-wide
 
-`git clone https://github.com/andreafrancia/trash-cli.git
-cd trash-cli
-sudo python setup.py install`
+     git clone https://github.com/andreafrancia/trash-cli.git
+     cd trash-cli
+     sudo python setup.py install
 
 User only
 
-`git clone https://github.com/andreafrancia/trash-cli.git
-cd trash-cli
-python setup.py install --user`
+     git clone https://github.com/andreafrancia/trash-cli.git
+     cd trash-cli
+     python setup.py install --user
 
 This gives you the following command line tools
 
-`trash-put           trash files and directories.
-trash-empty         empty the trashcan(s).
-trash-list          list trashed files.
-trash-restore       restore a trashed file.
-trash-rm            remove individual files from the trashcan.`
+     trash-put           trash files and directories.
+     trash-empty         empty the trashcan(s).
+     trash-list          list trashed files.
+     trash-restore       restore a trashed file.
+     trash-rm            remove individual files from the trashcan.`
 
 If those are too long of commands to type, you could alias any of them with a shorter command. In general, rm works well enough if you recognize its power and don't remove any files you really don't want to remove.
 
