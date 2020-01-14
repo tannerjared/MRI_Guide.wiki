@@ -24,7 +24,7 @@ To process MRI data, it's best to have an understanding of the command line (typ
 
 # Before You Begin
 
-Neuroimaging computing is generally done on Linux or macOS. You may need to be **logged in as root to install many of these programs**, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
+Neuroimaging computing is generally done on Linux or macOS. You may need to be **logged in as root or have administrative privileges to install many of these programs**, depending on the permissions of the directory on which you are installing. The following are specifics about operating systems I currently use to run neuroimaging analyses: 
 
 # macOS
 
