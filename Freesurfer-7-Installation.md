@@ -15,7 +15,7 @@ Current Stamp: freesurfer-linux-centos7_x86_64-7.0.0-20200429-3a03ebd
 INFO: SUBJECTS_DIR is /[path]/[to]/freesurfer/subjects
 Actual FREESURFER_HOME /[path]/[to]/freesurfer
 Linux [computer name] 5.4.0-28-generic #32-Ubuntu SMP Wed Apr 22 17:40:10 UTC 2020 x86_64 x86_64 x86_64 GNU/Linux
-lta_convert: /[path]/[to]/freesurfer/MCRv84/sys/os/glnxa64/libstdc++.so.6: version `GLIBCXX_3.4.19' not found (required by lta_convert)
+lta_convert: /[path]/[to]/freesurfer/MCRv84/sys/os/glnxa64/libstdc++.so.6: version 'GLIBCXX_3.4.19' not found (required by lta_convert)
 ERROR: Executable 'lta_convert -all-info failed! Is it missing from the distribution?'`
 
 Fixing this error was done by first removing the offending file
