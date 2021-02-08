@@ -1,6 +1,8 @@
 After starting a FreeView session , go to Applications --> Terminal Emulator.
 You can also start a Console session instead.
 
+The code below is specific to one user and subject so it needs to be edited.
+
 `module load freesurfer/7.1.1`
 
 `cd /blue/clp7934/share/jjtanner/subjects`
