@@ -12,7 +12,7 @@ Then import a csv file
 
 Convert a column to float
 
-`df = df.explode("BNM_ACC")`
+`df = df.explode("BNM_ACC")` #This is a variable of interest
 
 `df["BNM_ACC"] = df["BNM_ACC"].astype("float")`
 
@@ -36,3 +36,7 @@ color="white", edgecolor="gray")`
 `plt.ylabel("BNM - ACC Functional Connectivity")`
 
 `plt.show()`
+
+#Can save plots like this
+`plt.savefig("Violinplot_BNM-ACC_MCI_swarmplot.png",
+            format='png',dpi=300)`
