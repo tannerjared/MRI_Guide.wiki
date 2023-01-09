@@ -12,7 +12,7 @@ All b values = 100 were manually changed in the bval files to 101. EDDY has prob
 
 `mrconvert dwi_b0_PA.nii.gz -fslgrad dwi_b0_PA.bvec dwi_b0_PA.bval dwi_b0_PA.mif` #dwi_b0_PA.bvec and .bval files were copies of the dwi bvec and bvals that were edited to just include 0 0 0 and 0, respectively (with the bvec file having one column of three 0 values and not one row).
 
-`mrgrid dwi_b0_PA.mif regrid -template mean_b0_AP.mif b0_PA_resampled.mif`
+`mrgrid dwi_b0_PA.mif regrid -template mean_b0_AP.mif b0_PA_resampled.mif` #only necessary if the dimensions don't match exactly. Not an issue with our Siemens data.
 
 `mrcat mean_b0_AP.mif b0_PA_resampled.mif -axis 3 b0_pair.mif`
 
