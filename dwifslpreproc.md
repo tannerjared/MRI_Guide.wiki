@@ -25,3 +25,5 @@ This processing was tested most recently on a machine with an nvidia GPU running
 `dwi2mask dwi_den_preproc_unbiased.mif mask.mif`
 
 `mrview dwi_den_preproc_unbiased.mif`
+
+`mrconvert dwi_den_preproc_unbiased.mif dwi_den_preproc_unbiased.nii.gz  -export_grad_fsl dwi_den_preproc_unbiased.bvec dwi_den_preproc_unbiased.bval`
