@@ -27,3 +27,16 @@ This processing was tested most recently on a machine with an nvidia GPU running
 `mrview dwi_den_preproc_unbiased.mif`
 
 `mrconvert dwi_den_preproc_unbiased.mif dwi_den_preproc_unbiased.nii.gz  -export_grad_fsl dwi_den_preproc_unbiased.bvec dwi_den_preproc_unbiased.bval`
+
+Running this on the cluster requires additional steps
+
+To run in an interactive session (not necessarily recommended but done for testing)
+
+`srun -p gpu --nodes=1 --gpus=a100:1 --time=05:00:00 --mem=6gb --pty -u bash -i` #This requests one of the A100 GPUs with 6GB RAM for 5 hours
+
+`module load fsl/6.0.6 mrtrix cuda`
+
+Running this from a SLURM script would include the following in the header
+
+`#SBATCH --partition=gpu
+#SBATCH --gpus=a100:1`
