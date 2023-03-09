@@ -34,7 +34,7 @@ To run in an interactive session (not necessarily recommended but done for testi
 
 `srun -p gpu --nodes=1 --gpus=a100:1 --time=05:00:00 --mem=6gb --pty -u bash -i` #This requests one of the A100 GPUs with 6GB RAM for 5 hours
 
-`module load fsl/6.0.6 mrtrix cuda`
+`module load fsl/6.0.6 mrtrix cuda` #to run everything above we need ants `module load cuda gcc/5.2.0 ants fsl/6.0.6 mrtrix` but check to make sure this loads correctly
 
 Running this from a SLURM script would include the following in the header
 
