@@ -39,4 +39,5 @@ To run in an interactive session (not necessarily recommended but done for testi
 Running this from a SLURM script would include the following in the header
 
 `#SBATCH --partition=gpu`
+
 `#SBATCH --gpus=a100:1`
