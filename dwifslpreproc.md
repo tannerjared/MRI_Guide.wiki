@@ -1,6 +1,6 @@
 These commands depended on the scanner/sequence. The Philips PA sequence required the mrgrid (reslicing to match geometry) command. The Prisma scans did not require this step.
 
-All b values = 100 were manually changed in the bval files to 101. EDDY has problems with b=100. It's possible 100.01 might work but that has not been verified. Alternatively, the b=100 shells could be removed. The commands below are an example run for one participant's data at one time point.
+**All b values = 100 were manually changed in the bval files to 101. EDDY has problems with b=100.** It's possible 100.01 might work but that has not been verified. Alternatively, the b=100 shells could be removed. The commands below are an example run for one participant's data at one time point.
 
 This processing was tested most recently on a machine with an nvidia GPU running CUDA 12.0 and FSL 6.0.6.2. The eddy_cuda10.2 binaries called by the dwifslpreproc script successfully ran.
 
@@ -26,7 +26,7 @@ This processing was tested most recently on a machine with an nvidia GPU running
 
 `mrview dwi_den_preproc_unbiased.mif`
 
-`mrconvert dwi_den_preproc_unbiased.mif dwi_den_preproc_unbiased.nii.gz  -export_grad_fsl dwi_den_preproc_unbiased.bvec dwi_den_preproc_unbiased.bval`
+`mrconvert dwi_den_preproc_unbiased.mif dwi_den_preproc_unbiased.nii.gz -export_grad_fsl dwi_den_preproc_unbiased.bvec dwi_den_preproc_unbiased.bval`
 
 Running this on the cluster requires additional steps
 
@@ -43,3 +43,7 @@ Running this from a SLURM script would include the following in the header
 `#SBATCH --partition=gpu`
 
 `#SBATCH --gpus=a100:1`
+
+For freewater calculations it is best to use b values >= 1000. If you have multishell data with higher b values, you can extract the ones you want using this FSL tool with a sample command:
+
+`select_dwi_vols dwi_den_preproc_unbiased.nii.gz bvals dwi_den_preproc_unbiased_subset 0 -b 101 -b 400 -b 700 -b 1000 -obv bvecs`
