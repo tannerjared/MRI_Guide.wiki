@@ -44,6 +44,6 @@ Running this from a SLURM script would include the following in the header
 
 `#SBATCH --gpus=a100:1`
 
-For freewater calculations it is best to use b values >= 1000. If you have multishell data with higher b values, you can extract the ones you want using this FSL tool with a sample command:
+For freewater calculations it is best to use b values ≤ 1000. If you have multishell data with higher b values, you can extract the ones you want using this FSL tool following this sample command:
 
 `select_dwi_vols dwi_den_preproc_unbiased.nii.gz bvals dwi_den_preproc_unbiased_subset 0 -b 101 -b 400 -b 700 -b 1000 -obv bvecs`
