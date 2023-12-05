@@ -25,8 +25,9 @@ run_fsqc --subjects_dir ./fs_subjects --subjects sub001 --output_dir ./fsqc_out 
 Also run CAT12 toolbox for QC: https://neuro-jena.github.io/cat12-help/#intro
 
 If you have FLAIR (or other modalities), you can also run samseg but this is primarily an alternative to the standard recon-all stream. With FLAIR, however, it will provide white matter hyperintensity volumes: https://surfer.nmr.mgh.harvard.edu/fswiki/Samseg
+Can use CUDA if installed. The run_samseg command will use 8 cores so change that number if you want/have more or fewer.
 ```
 mri_coreg --mov flair.nii --ref t1.nii --reg flairToT1.lta
 mri_vol2vol --mov  flair.nii  --reg flairToT1.lta  --o flair_reg.nii --targ t1.nii
-run_samseg --input t1.nii flair_reg.nii --pallidum-separate --output samsegOutput/
+run_samseg --input t1.nii flair_reg.nii --pallidum-separate --output output/ --lesion --lesion-mask-pattern 0 1 --threads 8
 ```
