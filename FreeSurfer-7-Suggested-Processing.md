@@ -10,10 +10,24 @@ The hippocampus subfields and amydgala nuclei
 
 `segmentHA_T1.sh sub001`
 
-Thalamic nuclei and brainstem structures
+Thalamic nuclei, brainstem structures, hypothalamus
 
-`segmentThalamicNuclei.sh sub001
-segmentBS.sh sub001`
+```
+segmentThalamicNuclei.sh sub001
+segmentBS.sh sub001
+mri_segment_hypothalamic_subunits --s sub001 --threads 6
+```
+Then for QC can run FSQC (this is run on one subject but you can remove --subjects to run on all in the subjects_dir):
+```
+run_fsqc --subjects_dir ./fs_subjects --subjects sub001 --output_dir ./fsqc_out --shape --skullstrip-html --surfaces-html --screenshots-html --fornix-html --hippocampus-html --hippocampus-label T1.v22 --hypothalamus-html
+```
 
-Then samseg (to be updated when clearer instructions are available)
-`samseg --s sub001 --t1w sub001/mri/T1.mgz --t2w sub001_T2w.nii.gz --refmode t1w --threads 6`
+Also run CAT12 toolbox for QC: https://neuro-jena.github.io/cat12-help/#intro
+
+
+If you have FLAIR (or other data), you can also run samseg: https://surfer.nmr.mgh.harvard.edu/fswiki/Samseg
+```
+mri_coreg --mov flair.nii --ref t1.nii --reg flairToT1.lta
+mri_vol2vol --mov  flair.nii  --reg flairToT1.lta  --o flair_reg.nii --targ t1.nii
+run_samseg --input t1.nii flair_reg.nii --pallidum-separate --output samsegOutput/
+```
