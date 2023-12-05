@@ -24,8 +24,7 @@ run_fsqc --subjects_dir ./fs_subjects --subjects sub001 --output_dir ./fsqc_out 
 
 Also run CAT12 toolbox for QC: https://neuro-jena.github.io/cat12-help/#intro
 
-
-If you have FLAIR (or other data), you can also run samseg: https://surfer.nmr.mgh.harvard.edu/fswiki/Samseg
+If you have FLAIR (or other modalities), you can also run samseg but this is primarily an alternative to the standard recon-all stream. With FLAIR, however, it will provide white matter hyperintensity volumes: https://surfer.nmr.mgh.harvard.edu/fswiki/Samseg
 ```
 mri_coreg --mov flair.nii --ref t1.nii --reg flairToT1.lta
 mri_vol2vol --mov  flair.nii  --reg flairToT1.lta  --o flair_reg.nii --targ t1.nii
