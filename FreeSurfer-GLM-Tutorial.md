@@ -28,6 +28,7 @@ echo $SUBJECTS_DIR
 `cd glm && ls` #go in the GLM directory and display contents. The && runs the ls command if the previous command successfully completed.
 
 #####Preprocessing for the analysis has already been done. You do not need to run what's between the hashtags
+```
 #mris_preproc --fsgd gender_age.fsgd \
 #  --target fsaverage \
 #  --hemi lh \
@@ -40,6 +41,7 @@ echo $SUBJECTS_DIR
 #  --fwhm 10 \
 #  --cortex \
 #  --tval lh.gender_age.thickness.10.mgh
+```
 ######End no need to run
 
 #This next command runs the general linear model, which is a linear regression.
