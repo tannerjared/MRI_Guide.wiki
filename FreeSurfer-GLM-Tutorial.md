@@ -52,7 +52,7 @@ mri_glmfit \
 --glmdir lh.gender_age.glmdir
 ```
 
-### View the analysis
+### View the analysis results
 ```
 freeview -f $SUBJECTS_DIR/fsaverage/surf/lh.inflated:annot=aparc.annot:annot_outline=1:overlay=lh.gender_age.glmdir/lh-Avg-thickness-age-Cor/sig.mgh:overlay_threshold=1,5 -viewport 3d -layout 1
 ```
