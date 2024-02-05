@@ -1,5 +1,4 @@
-#Steps to run through the FreeSurfer GLM tutorial
-#In a HiPerGator Desktop session
+#Steps to run through the FreeSurfer GLM tutorial in a HiPerGator Desktop session
 
 `cd /blue/clp7934/share/Module5` #Go into the Module 5 directory
 
