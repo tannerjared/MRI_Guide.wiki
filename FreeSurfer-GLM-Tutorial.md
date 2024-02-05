@@ -21,7 +21,9 @@
 
 #Verify that SUBJECTS_DIR really is your current location.
 #Make sure the path printed to the screen is where you think you are.
-`echo $SUBJECTS_DIR`
+```
+echo $SUBJECTS_DIR
+```
 
 `cd glm && ls` #go in the GLM directory and display contents. The && runs the ls command if the previous command successfully completed.
 
