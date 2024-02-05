@@ -18,7 +18,7 @@
 
 `export SUBJECTS_DIR=$PWD` #set FreeSurfer's subjects directory to your current location. Alternatively, you can put in the whole path after the equal sign
 
-### Verify that SUBJECTS_DIR really is your current location. Make sure the path printed to the screen is where you think you are.
+This will verify that SUBJECTS_DIR really is your current location. Make sure the path printed to the screen is where you think you are.
 `
 echo $SUBJECTS_DIR
 `
