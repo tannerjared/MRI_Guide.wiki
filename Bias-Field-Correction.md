@@ -4,7 +4,7 @@ FreeSurfer's [main processing pipeline](https://surfer.nmr.mgh.harvard.edu/fswik
 
 However, if you are running other segmentation processes, it is good to be aware of bias field problems. You ideally should use images with bias field corrections.
 
-The two methods I prefer are either using FreeSurfer or FSL. Below, I will post an alternative method using [ANTs](http://stnava.github.io/ANTs/).
+The most automated methods I prefer are either using FreeSurfer or FSL. Below, I will post an alternative method using [ANTs](http://stnava.github.io/ANTs/) that also works well.
 
 # FreeSurfer
 
