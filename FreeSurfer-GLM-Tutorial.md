@@ -27,22 +27,22 @@ echo $SUBJECTS_DIR
 
 `cd glm && ls` #go in the GLM directory and display contents. The && runs the ls command if the previous command successfully completed.
 
-#####Preprocessing for the analysis has already been done. You do not need to run what's between the hashtags
+#####Preprocessing for the analysis has already been done. You do not need to run what's in the next block of code
 ```
-#mris_preproc --fsgd gender_age.fsgd \
-#  --target fsaverage \
-#  --hemi lh \
-#  --meas thickness \
-#  --out lh.gender_age.thickness.00.mgh
-#
-#  mri_surf2surf --hemi lh \
-#  --s fsaverage \
-#  --sval lh.gender_age.thickness.00.mgh \
-#  --fwhm 10 \
-#  --cortex \
-#  --tval lh.gender_age.thickness.10.mgh
+mris_preproc --fsgd gender_age.fsgd \
+--target fsaverage \
+--hemi lh \
+--meas thickness \
+--out lh.gender_age.thickness.00.mgh
+
+mri_surf2surf --hemi lh \
+--s fsaverage \
+--sval lh.gender_age.thickness.00.mgh \
+--fwhm 10 \
+--cortex \
+--tval lh.gender_age.thickness.10.mgh
 ```
-######End no need to run
+######This is the end of the code that has already been run. Run everything after this.
 
 #This next command runs the general linear model, which is a linear regression.
 #What you are testing is if there is a relationship between cortical thickness and age, adjusting for sex
