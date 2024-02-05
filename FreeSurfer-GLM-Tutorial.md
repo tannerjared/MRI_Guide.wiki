@@ -1,4 +1,4 @@
-#Steps to run through the FreeSurfer GLM tutorial in a HiPerGator Desktop session
+### Steps to run through the FreeSurfer GLM tutorial in a HiPerGator Desktop session
 
 `cd /blue/clp7934/share/Module5` #Go into the Module 5 directory
 
@@ -18,15 +18,14 @@
 
 `export SUBJECTS_DIR=$PWD` #set FreeSurfer's subjects directory to your current location. Alternatively, you can put in the whole path after the equal sign
 
-#Verify that SUBJECTS_DIR really is your current location.
-#Make sure the path printed to the screen is where you think you are.
+### Verify that SUBJECTS_DIR really is your current location. Make sure the path printed to the screen is where you think you are.
 `
 echo $SUBJECTS_DIR
 `
 
 `cd glm && ls` #go in the GLM directory and display contents. The && runs the ls command if the previous command successfully completed.
 
-#####Preprocessing for the analysis has already been done. You do not need to run what's in the next block of code
+### Preprocessing for the analysis has already been done. You do not need to run what's in the next block of code
 ```
 mris_preproc --fsgd gender_age.fsgd \
 --target fsaverage \
@@ -41,10 +40,9 @@ mri_surf2surf --hemi lh \
 --cortex \
 --tval lh.gender_age.thickness.10.mgh
 ```
-######This is the end of the code that has already been run. Run everything after this.
+### This is the end of the code that has already been run. Run everything after this.
 
-#This next command runs the general linear model, which is a linear regression.
-#What you are testing is if there is a relationship between cortical thickness and age, adjusting for sex
+### This next command runs the general linear model, which is a linear regression. What you are testing is if there is a relationship between cortical thickness and age, adjusting for sex
 
 ```
 mri_glmfit \
@@ -56,7 +54,7 @@ mri_glmfit \
 --glmdir lh.gender_age.glmdir
 ```
 
-#View the analysis
+### View the analysis
 ```
 freeview -f $SUBJECTS_DIR/fsaverage/surf/lh.inflated:annot=aparc.annot:annot_outline=1:overlay=lh.gender_age.glmdir/lh-Avg-thickness-age-Cor/sig.mgh:overlay_threshold=1,5 -viewport 3d -layout 1
 ```
