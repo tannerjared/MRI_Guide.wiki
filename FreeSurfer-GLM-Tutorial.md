@@ -21,9 +21,9 @@
 
 #Verify that SUBJECTS_DIR really is your current location.
 #Make sure the path printed to the screen is where you think you are.
-```
+`
 echo $SUBJECTS_DIR
-```
+`
 
 `cd glm && ls` #go in the GLM directory and display contents. The && runs the ls command if the previous command successfully completed.
 
@@ -44,14 +44,15 @@ echo $SUBJECTS_DIR
 
 #This next command runs the general linear model, which is a linear regression.
 #What you are testing is if there is a relationship between cortical thickness and age, adjusting for sex
+
 ```
 mri_glmfit \
-  --y lh.gender_age.thickness.10.mgh \
-  --fsgd gender_age.fsgd dods \
-  --C lh-Avg-thickness-age-Cor.mtx \
-  --surf fsaverage lh \
-  --cortex \
-  --glmdir lh.gender_age.glmdir
+--y lh.gender_age.thickness.10.mgh \
+--fsgd gender_age.fsgd dods \
+--C lh-Avg-thickness-age-Cor.mtx \
+--surf fsaverage lh \
+--cortex \
+--glmdir lh.gender_age.glmdir
 ```
 
 #View the analysis
