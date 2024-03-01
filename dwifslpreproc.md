@@ -36,7 +36,7 @@ To run in an interactive session (not necessarily recommended but done for testi
 
 `module load cuda gcc/5.2.0 ants fsl/6.0.6 mrtrix`
 
-#The order is important because if fsl is loaded too early we end up with an error. Loading fsl later in the list produced this message, which is what we want: "Lmod is automatically replacing "R/4.0" with "fsl/6.0.6"." If you load fsl earlier, R/4.0 replaces fsl and that will result in nothing working. I'm not sure why this behavior occurs.
+#The order is important because if fsl is loaded too early we end up with an error. Loading fsl later in the list produced this message, which is what we want: "Lmod is automatically replacing "R/4.0" with "fsl/6.0.6". If you load fsl earlier, R/4.0 replaces fsl and that will result in nothing working. I'm not sure why this behavior occurs.
 
 Running this from a SLURM script would include the following in the header
 
