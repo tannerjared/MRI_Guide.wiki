@@ -8,7 +8,7 @@ This processing was tested most recently on a machine with an nvidia GPU running
 
 `dwidenoise dwi.mif dwi_den.mif -noise noise.mif`
 
-`mrdegibbs dwi_den.mif dwi_den_deg.mif
+`mrdegibbs dwi_den.mif dwi_den_deg.mif`
 
 `dwiextract dwi_den_deg.mif - -bzero | mrmath - mean mean_b0_AP.mif -axis 3`
 
