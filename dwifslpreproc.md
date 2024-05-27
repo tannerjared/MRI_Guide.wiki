@@ -8,7 +8,9 @@ This processing was tested most recently on a machine with an nvidia GPU running
 
 `dwidenoise dwi.mif dwi_den.mif -noise noise.mif`
 
-`dwiextract dwi_den.mif - -bzero | mrmath - mean mean_b0_AP.mif -axis 3`
+`mrdegibbs dwi_den.mif dwi_den_deg.mif
+
+`dwiextract dwi_den_deg.mif - -bzero | mrmath - mean mean_b0_AP.mif -axis 3`
 
 `fslroi COLON02_POST_dwi_PA.nii.gz dwi_b0_PA.nii.gz 0 1`
 
@@ -18,15 +20,15 @@ This processing was tested most recently on a machine with an nvidia GPU running
 
 `mrcat mean_b0_AP.mif b0_PA_resampled.mif -axis 3 b0_pair.mif`
 
-`dwifslpreproc dwi_den.mif dwi_den_preproc.mif -nocleanup -pe_dir AP -rpe_pair -se_epi b0_pair.mif -eddy_options " --slm=linear --data_is_shelled"` #--slm=linear might be needed when fewer than 60 directions. Our data have more than that but each shell has fewer than 60 directions so I kept this command in. I'm not sure what difference it makes not having it.
+`dwifslpreproc dwi_den_deg.mif dwi_preproc.mif -nocleanup -pe_dir AP -rpe_pair -se_epi b0_pair.mif -eddy_options " --slm=linear --data_is_shelled"` #--slm=linear might be needed when fewer than 60 directions. Our data have more than that but each shell has fewer than 60 directions so I kept this command in. I'm not sure what difference it makes not having it.
 
-`dwibiascorrect ants dwi_den_preproc.mif dwi_den_preproc_unbiased.mif -bias bias.mif`
+`dwibiascorrect ants dwi_preproc.mif dwi_preproc_unbiased.mif -bias bias.mif`
 
-`dwi2mask dwi_den_preproc_unbiased.mif mask.mif`
+`dwi2mask dwi_preproc_unbiased.mif mask.mif`
 
-`mrview dwi_den_preproc_unbiased.mif`
+`mrview dwi_preproc_unbiased.mif`
 
-`mrconvert dwi_den_preproc_unbiased.mif dwi_den_preproc_unbiased.nii.gz -export_grad_fsl dwi_den_preproc_unbiased.bvec dwi_den_preproc_unbiased.bval`
+`mrconvert dwi_preproc_unbiased.mif dwi_preproc_unbiased.nii.gz -export_grad_fsl dwi_preproc_unbiased.bvec dwi_preproc_unbiased.bval`
 
 Running this on the cluster requires additional steps
 
@@ -46,4 +48,4 @@ Running this from a SLURM script would include the following in the header
 
 For freewater calculations it is best to use b values ≤ 1000. If you have multishell data with higher b values, you can extract the ones you want using this FSL tool following this sample command:
 
-`select_dwi_vols dwi_den_preproc_unbiased.nii.gz dwi_den_preproc_unbiased.bval dwi_den_preproc_unbiased_subset 0 -b 101 -b 400 -b 700 -b 1000 -obv dwi_den_preproc_unbiased.bvec`
+`select_dwi_vols dwi_preproc_unbiased.nii.gz dwi_preproc_unbiased.bval dwi_preproc_unbiased_subset 0 -b 101 -b 400 -b 700 -b 1000 -obv dwi_preproc_unbiased.bvec`
