@@ -30,10 +30,10 @@ pwd; hostname; date
 bids=/blue/jjtanner/shared/proact/dcm2bids
 
 # Define the output directory for fMRIPrep's preprocessed data
-out=/blue/jjtanner/shared/proact/dcm2bids/derivatives/fmriprep
+out=/blue/jjtanner/shared/{study}/dcm2bids/derivatives/fmriprep
 
 # Define a temporary working directory for intermediate files during processing
-tmp=/blue/jjtanner/shared/proact/dcm2bids/derivatives/tmp
+tmp=/blue/jjtanner/shared/{study}/dcm2bids/derivatives/tmp
 
 # Specify the path to the FreeSurfer license file
 FS_LICENSE=/apps/freesurfer/license/license.txt
