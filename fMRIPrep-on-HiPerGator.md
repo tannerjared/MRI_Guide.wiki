@@ -2,8 +2,10 @@ First, build an fMRIPrep container. In a HiPerGator Desktop session, go to Appli
 
 Then, in a location where you want to save the container (e.g., cd /blue/{group}/{gatorlink}/containers – that’s just an example, update to what matches your paths), run this:
 
+```
 export TMPDIR=$PWD
 apptainer build fmriprep-25.0.0.sif docker://nipreps/fmriprep:25.0.0
+```
 
 That might take up to an hour to complete, but hopefully doesn’t give any errors. 
 
